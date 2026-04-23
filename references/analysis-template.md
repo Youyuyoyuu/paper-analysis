@@ -4,6 +4,53 @@ Use this as the default structure for `output/<paper_slug>_review.md`. Adapt sec
 
 ## Default Sections
 
+Select the template language according to the user request. If the user does not specify a language, use the current conversation language.
+
+English template:
+
+```markdown
+# <Year / Venue or Short Title> Detailed Paper Analysis
+
+## 1. Basic Information
+- Title:
+- Authors:
+- Venue / Source:
+- Year:
+- DOI / URL:
+- Research object:
+- Main methods:
+- Core objective:
+
+## 2. One-Sentence Summary
+Explain in one paragraph what the paper does and why it matters.
+
+## 3. Background and Research Problem
+Explain the field context, prior methods / debates / gaps, and the core problem the authors address.
+
+## 4. Method Framework
+Explain the core methods, models, algorithms, experimental design, or theoretical framework. For method papers, clarify the workflow, inputs, outputs, key parameters, and decision criteria.
+
+## 5. Data / Experiments / Case Studies
+Organize by data set, experiment, case study, or paper section. For each one, describe the data source, selection criteria, method settings, main results, and interpretation.
+
+## 6. Main Results
+Summarize the most important findings, distinguishing directly supported paper results from your own inference.
+
+## 7. Main Contributions
+Explain what the paper adds relative to prior work, prioritizing reusable methods, data, evidence, theory, or workflows.
+
+## 8. Limitations and Critical Evaluation
+Discuss assumptions, data quality, parameter subjectivity, external validation, generalizability, reproducibility, and interpretive boundaries.
+
+## 9. Reproducible Workflow
+Convert the paper's method into executable steps that readers can reuse for new data or tasks.
+
+## 10. Overall Assessment
+Give a balanced judgment: what problem this paper is best suited to solve, what it cannot solve, and how to use it going forward.
+```
+
+Chinese template:
+
 ```markdown
 # <年份/期刊或短题名> 文章详细分析
 
