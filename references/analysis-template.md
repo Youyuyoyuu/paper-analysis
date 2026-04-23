@@ -47,7 +47,7 @@ Use this as the default structure for `output/<paper_slug>_review.md`. Adapt sec
 
 ## Figure Placement
 
-Place each figure immediately after the paragraph that first needs it. Add a one- or two-sentence Chinese caption beginning with `图示说明:`. Do not dump all figures at the end.
+Place each figure immediately after the paragraph that first needs it. Add a one- or two-sentence caption in the output language. In Chinese output, begin captions with `图示说明:`. In English output, begin captions with `Figure note:`. Do not dump all figures at the end.
 
 ## Analysis Standards
 

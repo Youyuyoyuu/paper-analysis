@@ -27,7 +27,7 @@ Use the PDF skill when PDF rendering or extraction details matter. Prefer `pypdf
 
 ## Writing Defaults
 
-- Write in Chinese unless the user requests another language.
+- Match the output language to the user request. If the user does not specify a language, use the current conversation language.
 - Be detailed but structured; prioritize the paper's research question, method, evidence, contribution, limitations, and reusable workflow.
 - Do not paste long extracted text. Summarize and paraphrase; use short quotations only when necessary.
 - Preserve domain terms, method names, model names, data set names, and equations.

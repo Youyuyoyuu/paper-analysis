@@ -40,7 +40,7 @@ output/assets/<paper_slug>_table_<n>_<short_topic>.png
 In Markdown, link images relative to `output/`:
 
 ```markdown
-![简短中文替代文本](assets/<paper_slug>_figure_1_workflow.png)
+![brief alt text in the output language](assets/<paper_slug>_figure_1_workflow.png)
 ```
 
 ## Validate
